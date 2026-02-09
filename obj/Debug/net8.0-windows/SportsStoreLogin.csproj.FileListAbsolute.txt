@@ -1,0 +1,9 @@
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\MainWindow.baml
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\App.g.cs
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin_MarkupCompile.cache
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin.g.resources
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin.GeneratedMSBuildEditorConfig.editorconfig
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin.AssemblyInfoInputs.cache
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin.AssemblyInfo.cs
+C:\SportsStoreLogin\obj\Debug\net8.0-windows\SportsStoreLogin.csproj.CoreCompileInputs.cache
